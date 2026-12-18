@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studyweave-planner"
+version = "1.0.0"
+description = "A local study planner with spaced review and calendar export"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Thameem Ansar"}]
+dependencies = []
+
+[project.scripts]
+studyweave = "studyweave:main"
+
+[tool.setuptools]
+py-modules = ["studyweave"]
